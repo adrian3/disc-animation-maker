@@ -1,0 +1,90 @@
+{
+  "format": "dvd-nrzi-disc-fill-v2",
+  "sourceImage": "research/experiments/dvd/dl-corrected-prototype/target.png",
+  "isoOutput": "research/experiments/dvd/dl-corrected-prototype/layer0.iso",
+  "startLba": 0,
+  "filesAtOuterRing": false,
+  "fillSectors": 1148944,
+  "totalSectors": 1148944,
+  "psnOffset": "0x30000",
+  "blockCount": 71809,
+  "algorithm": "dispersion",
+  "fastOutput": true,
+  "readCompatibility": "periodic-9b-16-v1",
+  "compatibilityChanges": 84199526,
+  "fastParallelism": 4,
+  "exactEccEfmReplay": false,
+  "finalBoundary": null,
+  "dispersionPool": {
+    "domain": "scrambled-main-data-byte-at-efmplus-input",
+    "blackByte": "0xA5",
+    "whiteByte": "0x92",
+    "blackTransitionsPerCodeword": 5,
+    "whiteTransitionsPerCodeword": 2,
+    "luminanceCalibration": "nominal-black-white-not-photometric-measurement",
+    "rasterSampling": "nearest-for-opaque-binary-grayscale-otherwise-alpha-weighted-bilinear",
+    "levels": [
+      {
+        "inputMinimum": 0,
+        "inputMaximum": 127,
+        "previewLuminance": 0,
+        "scrambledByte": "0xA5",
+        "transitionsPerCodeword": 5
+      },
+      {
+        "inputMinimum": 128,
+        "inputMaximum": 255,
+        "previewLuminance": 255,
+        "scrambledByte": "0x92",
+        "transitionsPerCodeword": 2
+      }
+    ]
+  },
+  "constraintStep": 64,
+  "constraintStepUsed": false,
+  "totalScore": null,
+  "totalScoreMaximum": 2353037312,
+  "scoreMetric": "payload-transition-class-error",
+  "normalizedScore": null,
+  "elapsedSeconds": 8.895215,
+  "imageMapping": {
+    "totalSectors": 1148944,
+    "innerRadiusMm": 24.175738662238427,
+    "outerRadiusMm": 46.28181211370999,
+    "channelBitLengthNm": 146.6,
+    "startAngleDegrees": 0,
+    "clockwise": true,
+    "luminanceThreshold": 128,
+    "alphaThreshold": 1,
+    "sampleEveryChannelBits": 64,
+    "pitchLinear": -1.677407663979666E-09,
+    "pitchQuadratic": -1.73989339948962E-10,
+    "pitchCubic": 2.2706221962112883E-09,
+    "tone": {
+      "ditherStrength": 0,
+      "levels": 2,
+      "brightness": 0,
+      "srgbLinearization": false
+    },
+    "usableSectors": null,
+    "imageOuterRadiusMm": null,
+    "outputSectors": 1148944,
+    "samplingOuterRadiusMm": 46.28181211370999
+  },
+  "pitchPolynomial": {
+    "variable": "x=(radiusMm-innerRadiusMm)/(outerRadiusMm-innerRadiusMm)",
+    "unit": "micrometres",
+    "constant": 0.750896210905865,
+    "linear": -1.2595590590267896E-09,
+    "quadratic": -1.30647936105688E-10,
+    "cubic": 1.70500160353381E-09
+  },
+  "iso": {
+    "mode": "raw-sector-image",
+    "logicalSectorBytes": 2048,
+    "imageSectors": 1148944,
+    "sparseFile": false,
+    "mountableFilesystem": false,
+    "hybrid": null
+  }
+}

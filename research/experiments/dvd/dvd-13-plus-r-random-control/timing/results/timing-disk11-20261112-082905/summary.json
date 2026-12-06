@@ -1,0 +1,302 @@
+{
+  "set_cd_speed": {
+    "requested_kBps": 5540,
+    "pure_cav": false,
+    "status": 0,
+    "sense": ""
+  },
+  "setup": {
+    "profile": "0x001B",
+    "profile_name": "DVD+R",
+    "family": "dvd",
+    "block_sectors": 16,
+    "last_lba": 2295103,
+    "first_track_audio": false,
+    "read_method": "read12"
+  },
+  "cache": {
+    "lba": 1147536,
+    "sectors": 1,
+    "plain": {
+      "n": 40,
+      "p50_us": 1279.3,
+      "p95_us": 2709.9,
+      "p99_us": 211696.7,
+      "min_us": 1247.8,
+      "max_us": 211696.7,
+      "failed": 0
+    },
+    "fua": {
+      "n": 40,
+      "p50_us": 51042.6,
+      "p95_us": 51139.1,
+      "p99_us": 51152.7,
+      "min_us": 43124.1,
+      "max_us": 51152.7,
+      "failed": 0
+    },
+    "plain_served_from_cache": true,
+    "fua_reads_media": true,
+    "flush_then_read_media": false,
+    "strategy": "fua"
+  },
+  "period": {
+    "zones": [
+      {
+        "fraction": 0.05,
+        "lba": 114752,
+        "usable": 40,
+        "durations": {
+          "n": 40,
+          "p50_us": 61718.8,
+          "p95_us": 73752.3,
+          "p99_us": 230700.1,
+          "min_us": 48155.0,
+          "max_us": 230700.1,
+          "failed": 0
+        },
+        "nominal_radius_mm": 26.747,
+        "period_ms": 25.47216,
+        "rpm": 2355.51,
+        "coherence": 0.9999,
+        "jitter_us": 63.12,
+        "jitter_deg": 0.892,
+        "used": 40,
+        "total": 40
+      },
+      {
+        "fraction": 0.5,
+        "lba": 1147536,
+        "usable": 40,
+        "durations": {
+          "n": 40,
+          "p50_us": 51099.8,
+          "p95_us": 61199.7,
+          "p99_us": 199251.5,
+          "min_us": 37555.3,
+          "max_us": 199251.5,
+          "failed": 0
+        },
+        "nominal_radius_mm": 44.384,
+        "period_ms": 25.47585,
+        "rpm": 2355.17,
+        "coherence": 1.0,
+        "jitter_us": 27.34,
+        "jitter_deg": 0.386,
+        "used": 40,
+        "total": 40
+      },
+      {
+        "fraction": 0.95,
+        "lba": 2180336,
+        "usable": 40,
+        "durations": {
+          "n": 40,
+          "p50_us": 45214.6,
+          "p95_us": 55724.5,
+          "p99_us": 193627.5,
+          "min_us": 35498.0,
+          "max_us": 193627.5,
+          "failed": 0
+        },
+        "nominal_radius_mm": 56.785,
+        "period_ms": 25.47611,
+        "rpm": 2355.15,
+        "coherence": 0.9997,
+        "jitter_us": 40.36,
+        "jitter_deg": 0.57,
+        "used": 39,
+        "total": 40
+      }
+    ],
+    "rotation": {
+      "mode": "CAV",
+      "period_ratio_outer_inner": 1.0002,
+      "nominal_clv_ratio": 2.123
+    }
+  },
+  "phase": {
+    "valid_only_under_cav": true,
+    "rotation_mode": "CAV",
+    "targets": [
+      {
+        "target_fraction": 0.15,
+        "ref_lba": 114752,
+        "target_lba": 344256,
+        "read_end_lba": 344272,
+        "nominal_turns_between": 6464.58,
+        "target_durations": {
+          "n": 24,
+          "p50_us": 136969.6,
+          "p95_us": 156167.9,
+          "p99_us": 169564.8,
+          "min_us": 119350.7,
+          "max_us": 169564.8,
+          "failed": 0
+        },
+        "ref": {
+          "period_ms": 25.47614,
+          "rpm": 2355.15,
+          "coherence": 1.0,
+          "jitter_us": 29.9,
+          "jitter_deg": 0.423,
+          "used": 24,
+          "total": 24
+        },
+        "phase": {
+          "mean_deg": 145.474,
+          "std_deg": 0.607,
+          "sem_deg": 0.124,
+          "used": 24,
+          "total": 24
+        }
+      },
+      {
+        "target_fraction": 0.35,
+        "ref_lba": 114752,
+        "target_lba": 803280,
+        "read_end_lba": 803296,
+        "nominal_turns_between": 17088.84,
+        "target_durations": {
+          "n": 24,
+          "p50_us": 186902.5,
+          "p95_us": 202113.4,
+          "p99_us": 222378.4,
+          "min_us": 160449.6,
+          "max_us": 222378.4,
+          "failed": 0
+        },
+        "ref": {
+          "period_ms": 25.47623,
+          "rpm": 2355.14,
+          "coherence": 1.0,
+          "jitter_us": 32.2,
+          "jitter_deg": 0.455,
+          "used": 24,
+          "total": 24
+        },
+        "phase": {
+          "mean_deg": 179.203,
+          "std_deg": 0.644,
+          "sem_deg": 0.131,
+          "used": 24,
+          "total": 24
+        }
+      },
+      {
+        "target_fraction": 0.55,
+        "ref_lba": 114752,
+        "target_lba": 1262304,
+        "read_end_lba": 1262320,
+        "nominal_turns_between": 25920.34,
+        "target_durations": {
+          "n": 24,
+          "p50_us": 225424.7,
+          "p95_us": 254367.8,
+          "p99_us": 257928.9,
+          "min_us": 199027.8,
+          "max_us": 257928.9,
+          "failed": 0
+        },
+        "ref": {
+          "period_ms": 25.4762,
+          "rpm": 2355.14,
+          "coherence": 1.0,
+          "jitter_us": 26.41,
+          "jitter_deg": 0.373,
+          "used": 24,
+          "total": 24
+        },
+        "phase": {
+          "mean_deg": 36.248,
+          "std_deg": 0.782,
+          "sem_deg": 0.16,
+          "used": 24,
+          "total": 24
+        }
+      },
+      {
+        "target_fraction": 0.75,
+        "ref_lba": 114752,
+        "target_lba": 1721312,
+        "read_end_lba": 1721328,
+        "nominal_turns_between": 33642.79,
+        "target_durations": {
+          "n": 24,
+          "p50_us": 270178.8,
+          "p95_us": 319143.9,
+          "p99_us": 322483.8,
+          "min_us": 240112.2,
+          "max_us": 322483.8,
+          "failed": 0
+        },
+        "ref": {
+          "period_ms": 25.47615,
+          "rpm": 2355.14,
+          "coherence": 0.9999,
+          "jitter_us": 31.45,
+          "jitter_deg": 0.444,
+          "used": 23,
+          "total": 24
+        },
+        "phase": {
+          "mean_deg": 156.656,
+          "std_deg": 0.661,
+          "sem_deg": 0.135,
+          "used": 24,
+          "total": 24
+        }
+      },
+      {
+        "target_fraction": 0.95,
+        "ref_lba": 114752,
+        "target_lba": 2180336,
+        "read_end_lba": 2180352,
+        "nominal_turns_between": 40592.22,
+        "target_durations": {
+          "n": 24,
+          "p50_us": 287223.2,
+          "p95_us": 321603.1,
+          "p99_us": 325942.9,
+          "min_us": 261290.4,
+          "max_us": 325942.9,
+          "failed": 0
+        },
+        "ref": {
+          "period_ms": 25.47615,
+          "rpm": 2355.14,
+          "coherence": 1.0,
+          "jitter_us": 31.59,
+          "jitter_deg": 0.446,
+          "used": 24,
+          "total": 24
+        },
+        "phase": {
+          "mean_deg": 131.758,
+          "std_deg": 0.77,
+          "sem_deg": 0.157,
+          "used": 24,
+          "total": 24
+        }
+      }
+    ],
+    "note": "phase = spindle phase of target completion minus reference completion; it equals the disc angle between the ends of the two read blocks plus a constant decode-latency term, modulo 360 degrees"
+  },
+  "device": "disk11",
+  "args": {
+    "drive": "disk11",
+    "sim": null,
+    "seed": 1,
+    "out": "research/experiments/dvd/dvd-13-plus-r-random-control/timing/results",
+    "read": "auto",
+    "reps": 24,
+    "period_reads": 40,
+    "targets": null,
+    "ref": 0.05,
+    "speed": 5540,
+    "cav": false,
+    "sectors": 1,
+    "host_delay_ms": 100.0,
+    "evict_sectors": 1024
+  }
+}

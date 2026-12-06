@@ -1,0 +1,32 @@
+{
+  "preset": {
+    "id": "gx40n-cmc-d03-layer0-provisional",
+    "displayName": "CMC MAG D03 layer 0 provisional",
+    "description": "Drive-timing calibration (discprobe); fitted over 25.5-44.5 mm, max angle difference to the measured map 0.000 deg",
+    "totalSectors": 1148944,
+    "innerRadiusMm": 24.175738662238427,
+    "outerRadiusMm": 46.28181211370999,
+    "channelBitLengthNm": 146.6,
+    "pitchLinear": -1.677407663979666e-09,
+    "pitchQuadratic": -1.73989339948962e-10,
+    "pitchCubic": 2.2706221962112883e-09
+  },
+  "fit": {
+    "innerRadiusMm": 24.175738662238427,
+    "outerRadiusMm": 46.28181211370999,
+    "pitchLinear": -1.677407663979666e-09,
+    "pitchQuadratic": -1.73989339948962e-10,
+    "pitchCubic": 2.2706221962112883e-09,
+    "p0_um": 0.7508962109013934,
+    "fit_range_mm": [
+      25.5,
+      44.5
+    ],
+    "max_angle_diff_deg": 0.00042052970536136995,
+    "rms_angle_diff_deg": 0.00014928902831993978,
+    "peak_to_peak_angle_diff_deg": 0.000691631483722337
+  },
+  "source": {
+    "geo": "summary.json"
+  }
+}

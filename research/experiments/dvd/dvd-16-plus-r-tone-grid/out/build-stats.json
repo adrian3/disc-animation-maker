@@ -1,0 +1,11 @@
+{
+ "patchBytes": 1083195345,
+ "unassigned": 0,
+ "notBlackInB": 16497,
+ "maxOutsideMm": 0.01703684891128532,
+ "sectors": 2295104,
+ "maxWindowPlainA5": 0.22063446044921875,
+ "maxWindowDarkness": 0.300048828125,
+ "meanDarkness": 0.14990957677880265,
+ "emptyCells": []
+}

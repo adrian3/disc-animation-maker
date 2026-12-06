@@ -1,0 +1,8 @@
+{
+  "scope": "full offline comparison of both packaged halves; not verification of a physical disc",
+  "layer0_exact_match": true,
+  "layer1_exact_match_to_successful_iso": true,
+  "layer0_sha256": "e46f3f88cdcfee7e6fe9611a518c3a5749c3fa4f9d6dc3f05a217d661f82cd37",
+  "layer1_sha256": "82dfae3b00b71923243bdf256aed25f3c0e4c7749397bf24714cad1229035aba",
+  "output_bytes": 4706074624
+}

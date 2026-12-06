@@ -1,0 +1,51 @@
+{
+  "status": "Prepared; drive-measured geometry from disc 4; burn pending",
+  "type": "Custom hybrid: official coarse target plus diagnostic spokes in white gaps",
+  "baseTargetId": "5dd0e1c10e5649f4bd79f9b2f225f2bb",
+  "baseWavSha256": "0c5b022763bc60626c4709037bf9b91d29d004e052674c380495180224df4174",
+  "parameters": {
+    "Kind": 0,
+    "InnerRadiusMm": 25.063827,
+    "OuterRadiusMm": 58.058604,
+    "Sectors": 359849,
+    "LinearDensity": 1200,
+    "PitchLinear": 0,
+    "PitchQuadratic": 0,
+    "PitchCubic": 0,
+    "BluRayInvertMapping": false,
+    "DrawingStartSector": 0,
+    "BluRayIsoTimestamp": null,
+    "DrawingEndSectorExclusive": 0,
+    "UsableSectors": 359000
+  },
+  "spokes": {
+    "count": 4,
+    "centerAnglesDegrees": [
+      0,
+      90,
+      180,
+      270
+    ],
+    "angularWidthDegrees": 20,
+    "radialSegmentsMm": [
+      [
+        34.18229823573659,
+        37.17127221064789
+      ],
+      [
+        46.12137849847338,
+        49.51356247527597
+      ]
+    ],
+    "guardFromCalibrationEdgesMm": 1.1
+  },
+  "payloadBytesChanged": 36873384,
+  "validation": {
+    "allModifiedBytesVerified": true,
+    "everyCalibrationBandAndGuardUnchanged": true,
+    "changesOnly": "AA to 0D inside the specified spoke mask",
+    "waveFormatAndLengthPassed": true
+  },
+  "wavSha256": "b5aa898508eeafabe532b8c754c5a5c5cea88eba82bda3427520a858cf269ddc",
+  "note": "The copied base target record describes the protected calibration portion only. Retain this custom-overlay manifest with it. Spokes are visual diagnostics, not additional stock-reader fitting marks."
+}

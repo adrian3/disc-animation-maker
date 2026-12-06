@@ -1,0 +1,32 @@
+{
+  "preset": {
+    "id": "ade-memorex-dvd-r-ritekf1-gx40n",
+    "displayName": "Memorex DVD-R RITEKF1 (GX40N drive-timing)",
+    "description": "Drive-timing calibration (discprobe); fitted over 25.6-54.3 mm, max angle difference to the measured map 0.001 deg",
+    "totalSectors": 2298496,
+    "innerRadiusMm": 23.934849914585484,
+    "outerRadiusMm": 58.01188110727621,
+    "channelBitLengthNm": 133.3,
+    "pitchLinear": 6.036099343228047e-08,
+    "pitchQuadratic": -1.3961449966282642e-07,
+    "pitchCubic": 9.804923318810515e-08
+  },
+  "fit": {
+    "innerRadiusMm": 23.934849914585484,
+    "outerRadiusMm": 58.01188110727621,
+    "pitchLinear": 6.036099343228047e-08,
+    "pitchQuadratic": -1.3961449966282642e-07,
+    "pitchCubic": 9.804923318810515e-08,
+    "p0_um": 0.74010454866572,
+    "fit_range_mm": [
+      25.6,
+      54.3
+    ],
+    "max_angle_diff_deg": 0.0010701037396057204,
+    "rms_angle_diff_deg": 0.000338594838907397,
+    "peak_to_peak_angle_diff_deg": 0.0016123263096055108
+  },
+  "source": {
+    "geo": "summary.json"
+  }
+}

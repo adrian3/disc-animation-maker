@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Disc Animation Maker</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar__inner">
+        <p class="eyebrow">Animated GIFs onto CDs and DVDs</p>
+        <h1>Disc Animation Maker</h1>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <section class="controls" aria-label="Render controls">
+        <div class="section-copy">
+          <p class="eyebrow">Source</p>
+          <p class="lead">Choose a GIF to lay its frames around the disc, or a PNG or JPG to print one picture across the whole disc.</p>
+        </div>
+
+        <form id="render-form" class="control-stack">
+          <div class="field">
+            <label for="gif-input">GIF, PNG or JPG</label>
+            <input id="gif-input" name="gif" type="file" accept=".gif,.png,.jpg,.jpeg,image/gif,image/png,image/jpeg" required />
+            <button id="test-pattern-button" type="button" class="button--secondary">Use test pattern</button>
+            <p class="field-note">For a still picture, make it square and use the
+              <a href="/static/disc-image-template.png" download>disc sizing template</a>.</p>
+            <p class="field-note is-hidden" id="still-note">Still image: one picture fills the 120 mm disc square, centred. Frame layout controls are hidden.</p>
+          </div>
+
+          <fieldset class="mode-group anim-only">
+            <legend>Orientation</legend>
+            <div class="segmented" role="radiogroup" aria-label="Orientation">
+              <button type="button" class="segment" data-orientation="radial-out" aria-pressed="false">Outward</button>
+              <button type="button" class="segment is-active" data-orientation="radial-in" aria-pressed="true">Inward</button>
+              <button type="button" class="segment" data-orientation="upright" aria-pressed="false">Upright</button>
+            </div>
+            <input id="orientation-input" type="hidden" name="orientation" value="radial-in" />
+          </fieldset>
+
+          <fieldset class="mode-group">
+            <legend>Background</legend>
+            <div class="segmented segmented--two" role="radiogroup" aria-label="Background color">
+              <button type="button" class="segment segment--background is-active" data-background="white" aria-pressed="true">White</button>
+              <button type="button" class="segment segment--background" data-background="black" aria-pressed="false">Black</button>
+            </div>
+            <input id="background-input" type="hidden" name="background" value="white" />
+          </fieldset>
+
+          <div class="field field--compact">
+            <label for="dpi-input">Output DPI</label>
+            <input id="dpi-input" name="dpi" type="number" min="150" step="50" value="600" />
+          </div>
+
+          <div class="field anim-only">
+            <label for="density-input">Density</label>
+            <input id="density-input" name="density" type="range" min="-1.1" max="1.1" step="0.05" value="0" />
+            <div class="slider-meta">
+              <span>More gap</span>
+              <strong id="density-value">Balanced</strong>
+              <span>Overlap</span>
+            </div>
+          </div>
+
+          <div class="field anim-only">
+            <label for="size-input">Image size</label>
+            <input id="size-input" name="image_size_adjust" type="range" min="-1.1" max="1.1" step="0.05" value="0" />
+            <div class="slider-meta">
+              <span>Small</span>
+              <strong id="size-value">Medium</strong>
+              <span>Large</span>
+            </div>
+          </div>
+
+          <div class="field anim-only">
+            <label for="ring-input">Ring alignment</label>
+            <input id="ring-input" name="ring_position" type="range" min="-1.1" max="1.55" step="0.05" value="1" />
+            <div class="slider-meta">
+              <span>Inner edge</span>
+              <strong id="ring-value">Outer edge</strong>
+              <span>Beyond edge</span>
+            </div>
+          </div>
+
+          <fieldset class="mode-group anim-only">
+            <legend>Blend mode</legend>
+            <div class="segmented" role="radiogroup" aria-label="Blend mode">
+              <button type="button" class="segment is-active" data-blend="normal" aria-pressed="true">Normal</button>
+              <button type="button" class="segment" data-blend="multiply" aria-pressed="false">Multiply</button>
+              <button type="button" class="segment" data-blend="screen" aria-pressed="false">Screen</button>
+            </div>
+            <input id="blend-input" type="hidden" name="blend_mode" value="normal" />
+          </fieldset>
+
+          <fieldset class="mode-group">
+            <legend>Output</legend>
+            <div class="segmented segmented--two" role="radiogroup" aria-label="Output">
+              <button type="button" class="segment is-active" data-output="template" aria-pressed="true">Print template</button>
+              <button type="button" class="segment" data-output="disc" aria-pressed="false">Burnable disc</button>
+            </div>
+          </fieldset>
+
+          <div id="disc-panel" class="disc-panel is-hidden">
+            <div class="field">
+              <label for="disc-preset">Disc type</label>
+              <select id="disc-preset"></select>
+              <p class="field-note" id="disc-preset-note">Loading disc presets...</p>
+              <button id="disc-check-button" type="button" class="button--secondary">Check inserted disc</button>
+              <p class="field-note" id="disc-check-status" role="status"></p>
+            </div>
+
+            <div class="field">
+              <label for="threshold-input">Black / white threshold</label>
+              <input id="threshold-input" type="range" min="1" max="254" step="1" value="128" />
+              <div class="slider-meta">
+                <span>More white</span>
+                <strong id="threshold-value">128</strong>
+                <span>More black</span>
+              </div>
+            </div>
+
+            <div class="toggle-row">
+              <label><input id="dither-input" type="checkbox" /> Dither</label>
+              <label><input id="invert-input" type="checkbox" /> Invert</label>
+            </div>
+
+            <button id="disc-track-button" type="button" class="button">
+              <span>Make disc image</span>
+            </button>
+            <p class="field-note" id="disc-status" role="status">The clear ring shows where the picture will be written.</p>
+          </div>
+
+          <div class="button-row">
+            <button id="download-jpg-button" type="button">
+              <span>Download JPG</span>
+            </button>
+            <button id="download-png-button" type="submit" class="button--secondary">
+              <span>Download PNG</span>
+            </button>
+          </div>
+        </form>
+
+        <dl class="meta" id="meta-panel">
+          <div>
+            <dt>Frames</dt>
+            <dd id="meta-frames">-</dd>
+          </div>
+          <div>
+            <dt>Source</dt>
+            <dd id="meta-size">-</dd>
+          </div>
+          <div>
+            <dt>Output</dt>
+            <dd id="meta-output">-</dd>
+          </div>
+          <div>
+            <dt>Status</dt>
+            <dd id="meta-status">Waiting for an image</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="preview" aria-label="Rendered output">
+        <div class="preview__surface">
+          <canvas id="preview-canvas" class="preview__canvas is-hidden" aria-label="Live CD layout preview"></canvas>
+          <div id="preview-empty" class="preview__empty">
+            <p class="eyebrow">Preview</p>
+            <p>The live canvas preview will appear here.</p>
+          </div>
+        </div>
+        <div id="disc-result" class="disc-result is-hidden">
+          <p class="eyebrow">Disc image</p>
+          <img id="disc-preview-image" alt="Decoded preview of the generated disc track" />
+          <p class="field-note" id="disc-result-note"></p>
+          <div class="button-row">
+            <button id="burn-button" type="button" class="button"><span>Burn to disc</span></button>
+            <button id="disc-reveal-button" type="button" class="button button--secondary"><span>Show in Finder</span></button>
+          </div>
+          <div id="burn-panel" class="burn-panel is-hidden">
+            <div class="burn-bar"><div id="burn-bar-fill" class="burn-bar__fill"></div></div>
+            <p class="field-note" id="burn-status"></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="/static/app.js" defer></script>
+  </body>
+</html>

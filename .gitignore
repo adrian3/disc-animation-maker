@@ -1,0 +1,56 @@
+# Local only: third-party source (DiscImageStudio, discprobe-macos), installed tools, generated discs
+local/
+
+# App runtime
+app/.generated/
+app/.run/
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+
+# Large research data stays on disk, not in git
+*.iso
+*.wav
+*.raw
+*.bgra
+*.npz
+*.tmp
+research/**/readback*.wav
+*.bin
+# Raw camera files, generated research output, and machine diagnostics
+/research/**/*.HEIC
+research/**/IMG_*.png
+/research/**/*.log
+/research/**/burn-run.txt
+/research/**/job.json
+/research/**/out/*
+!/research/experiments/dvd/dvd-16-plus-r-tone-grid/out/build-stats.json
+/research/**/tmp/
+/research/**/tone-grid-notes.pdf
+/research/**/tone-grid-notes-p*.png
+/research/experiments/dvd/hardware-diagnostic.json
+/research/experiments/dvd/usb-connection.txt
+/research/experiments/dvd/dvd-03-plus-r-dl/timing-diagnostic/*-services.txt
+/research/experiments/dvd/dvd-03-plus-r-dl/timing-diagnostic/discprobe-spt-original.c
+/research/experiments/dvd/dvd-14-plus-r-rita-writesafe3/
+/research/experiments/dvd/dvd-15-plus-r-rita-keep-half/
+
+# Local experiment archive
+/research/scripts/
+/research/notes/EXPERIMENT.md
+/research/notes/FINDINGS-2026-11-09.md
+/research/experiments/calibration/README.md
+/research/experiments/calibration/cd-01-observation/
+/research/experiments/calibration/cd-02-coarse/
+/research/experiments/calibration/cd-03-coarse-review/
+/research/experiments/calibration/cd-03-hybrid-review/
+/research/experiments/contrast/
+/research/experiments/test-burn/
+/research/experiments/dvd/DIAGNOSIS.md
+/research/experiments/dvd/dvd-01-test/
+/research/experiments/dvd/dvd-02-retry-4x/
+/research/experiments/dvd/dvd-03-plus-r-dl/
+/research/experiments/dvd/dvd-04-corrected-plus-r-dl/
+/research/experiments/dvd/dvd-05-random-control/
+/research/experiments/dvd/dvd-07-rw-picture-test/

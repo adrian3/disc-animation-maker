@@ -1,0 +1,33 @@
+{
+  "target": {
+    "schemaVersion": 13,
+    "artwork": "AngleSweepBands",
+    "id": "4ea9224d85514e5583614ef9c61ca672",
+    "parameters": {
+      "kind": "Cd",
+      "innerRadiusMm": 24.837775,
+      "outerRadiusMm": 58.020875,
+      "sectors": 359848,
+      "linearDensity": 1200,
+      "pitchLinear": 0,
+      "pitchQuadratic": 0,
+      "pitchCubic": 0,
+      "bluRayInvertMapping": false,
+      "drawingStartSector": 0,
+      "bluRayIsoTimestamp": null,
+      "drawingEndSectorExclusive": 0,
+      "usableSectors": 359000
+    },
+    "options": {
+      "largeCellMm": 8.218724458204335,
+      "mediumCellMm": 4.109362229102167,
+      "smallCellMm": 2.0546811145510837,
+      "sectorGapMm": 1
+    },
+    "cells": []
+  },
+  "observations": [],
+  "fitOptions": null,
+  "cdInterleave": true,
+  "photo": null
+}

@@ -1,0 +1,54 @@
+{
+  "targetId": "4ea9224d85514e5583614ef9c61ca672",
+  "schemaVersion": 13,
+  "artwork": "AngleSweepBands",
+  "parameters": {
+    "Kind": 0,
+    "InnerRadiusMm": 24.837775,
+    "OuterRadiusMm": 58.020875,
+    "Sectors": 359848,
+    "LinearDensity": 1200,
+    "PitchLinear": 0,
+    "PitchQuadratic": 0,
+    "PitchCubic": 0,
+    "BluRayInvertMapping": false,
+    "DrawingStartSector": 0,
+    "BluRayIsoTimestamp": null,
+    "DrawingEndSectorExclusive": 0,
+    "UsableSectors": 359000
+  },
+  "bandEdges": [
+    {
+      "band": 1,
+      "startProgress": 0.035,
+      "endProgress": 0.17,
+      "startLogicalByte": 29622688,
+      "endLogicalByteExclusive": 143881625,
+      "predictedInnerRadiusMm": 26.70482741676399,
+      "predictedOuterRadiusMm": 32.92918515009406
+    },
+    {
+      "band": 2,
+      "startProgress": 0.305,
+      "endProgress": 0.51,
+      "startLogicalByte": 258140562,
+      "endLogicalByteExclusive": 431644873,
+      "predictedInnerRadiusMm": 38.151207869990166,
+      "predictedOuterRadiusMm": 44.93510398392636
+    },
+    {
+      "band": 3,
+      "startProgress": 0.705,
+      "endProgress": 0.955,
+      "startLogicalByte": 596685560,
+      "endLogicalByteExclusive": 808276184,
+      "predictedInnerRadiusMm": 50.55014747223988,
+      "predictedOuterRadiusMm": 56.94465845598645
+    }
+  ],
+  "outputBytes": 844368000,
+  "expectedWaveBytes": 844368044,
+  "burnSpeed": 10,
+  "media": "Verbatim CD-R, same pack as first observation",
+  "status": "Prepared, not yet burned"
+}

@@ -1,0 +1,173 @@
+{
+  "note": "Burnable disc presets. The tested setups use an HL-DT-ST GX40N SuperDrive (see research/README.md). A calibration fits its disc pack, burner and speed. 'media' is what the Burn button checks before writing. Relative paths start at the repo root.",
+  "cliPath": "local/tools/disc-image-studio/disc-image-studio",
+  "outputDir": "local/disc-output",
+  "pythonWithNumpy": "local/tools/photo-analysis-venv/bin/python3",
+  "cdrecord": "cdrecord",
+  "presets": [
+    {
+      "id": "ade-verbatim-drive-measured",
+      "label": "Verbatim CD-R (Moser Baer): measured",
+      "kind": "cd",
+      "innerRadiusMm": 25.063827,
+      "outerRadiusMm": 58.058604,
+      "sectors": 359849,
+      "usableSectors": 359000,
+      "velocityMmPerSecond": 1200,
+      "pitchLinear": 0,
+      "pitchQuadratic": 0,
+      "pitchCubic": 0,
+      "calibrated": true,
+      "status": "Tested on an 80-minute Verbatim CD-R made by Moser Baer, written on the GX40N SuperDrive at 10×.",
+      "media": {
+        "label": "Verbatim CD-R (Moser Baer)",
+        "mediaTypePattern": "CD-R",
+        "manufacturerContains": "Moser Baer",
+        "burnSpeed": 10,
+        "minutes": 10
+      }
+    },
+    {
+      "id": "ade-memorex-dvd-r-ritekf1-gx40n",
+      "label": "Memorex DVD-R: measured (write-safe)",
+      "kind": "dvd",
+      "calibrated": true,
+      "innerRadiusMm": 23.934849914585484,
+      "outerRadiusMm": 58.01188110727621,
+      "totalSectors": 2298496,
+      "fillSectors": 2297888,
+      "channelBitLengthNm": 133.3,
+      "pitchLinear": 6.036099343228047e-08,
+      "pitchQuadratic": -1.3961449966282642e-07,
+      "pitchCubic": 9.804923318810515e-08,
+      "writeSafe": true,
+      "status": "RITEKF1 at 4×. Start with mostly light artwork. The preset lightens very dark areas to reduce write failures.",
+      "media": {
+        "label": "Memorex DVD-R (RITEKF1)",
+        "mediaTypePattern": "DVD-R sequential",
+        "manufacturerContains": "RITEKF1",
+        "burnSpeed": 4,
+        "minutes": 18
+      }
+    },
+    {
+      "id": "ade-memorex-dvd-rw-cmcw03-gx40n",
+      "label": "Memorex DVD-RW: measured + wave correction (reusable)",
+      "kind": "dvd",
+      "calibrated": true,
+      "innerRadiusMm": 23.988293483740545,
+      "outerRadiusMm": 57.96903180310257,
+      "totalSectors": 2298496,
+      "fillSectors": 2297888,
+      "channelBitLengthNm": 133.3,
+      "pitchLinear": -0.02415096863510129,
+      "pitchQuadratic": 0.029385902448158106,
+      "pitchCubic": -0.017150222138639638,
+      "warpCsv": "app/calibration/memorex-dvd-rw-cmcw03-warp.csv",
+      "warpSign": 1,
+      "status": "CMCW03 at 4×. The preset corrects the measured wave in the spiral. Burning a used disc erases it first.",
+      "media": {
+        "label": "Memorex DVD-RW (CMCW03)",
+        "mediaTypePattern": "DVD-RW",
+        "manufacturerContains": "CMCW03",
+        "burnSpeed": 4,
+        "eraseFirst": true,
+        "minutes": 40
+      }
+    },
+    {
+      "id": "memorex-dvd+r-cmc-m01",
+      "label": "Memorex DVD+R (24-58 mm)",
+      "kind": "dvd",
+      "calibrated": true,
+      "innerRadiusMm": 24.1613051103722,
+      "outerRadiusMm": 57.91445886648169,
+      "totalSectors": 2295104,
+      "fillSectors": 2295104,
+      "channelBitLengthNm": 133.3,
+      "pitchLinear": -0.00021065025784591627,
+      "pitchQuadratic": 0.0003409700558360751,
+      "pitchCubic": -0.00017760559484761873,
+      "status": "CMC MAG M01 at 4×. The preset adjusts large black areas to reduce write failures.",
+      "media": {
+        "label": "Memorex DVD+R 16x (CMC MAG M01)",
+        "mediaTypePattern": "DVD+R",
+        "manufacturerContains": "CMC MAG",
+        "mediaCodeContains": "M01",
+        "burnSpeed": 4,
+        "minutes": 20
+      },
+      "writeSafe": 3
+    },
+    {
+      "id": "ade-verbatim-dvd+r-dl-cmc-d03-l0-full",
+      "label": "Verbatim DVD+R DL: full (24-58 mm)",
+      "kind": "dvd-dl",
+      "calibrated": true,
+      "innerRadiusMm": 24.175738662238427,
+      "outerRadiusMm": 58.42551763526271,
+      "totalSectors": 2086912,
+      "channelBitLengthNm": 146.6,
+      "pitchLinear": 0,
+      "pitchQuadratic": 0,
+      "pitchCubic": 0,
+      "layerBreak": 2086912,
+      "layer1Source": "",
+      "status": "CMC MAG D03 at 4×. The picture fills layer 0 to the outer edge. The final image is about 8.5 GB.",
+      "media": {
+        "label": "Verbatim DVD+R DL (CMC MAG D03)",
+        "mediaTypePattern": "DVD+R/DL",
+        "manufacturerContains": "CMC MAG",
+        "burnSpeed": 4,
+        "minutes": 40,
+        "mediaCodeContains": "D03"
+      }
+    },
+    {
+      "id": "ade-verbatim-dvd+r-dl-cmc-d03-l0",
+      "label": "Verbatim DVD+R DL: half (24-46 mm, proven)",
+      "kind": "dvd-dl",
+      "calibrated": true,
+      "innerRadiusMm": 24.175738662238427,
+      "outerRadiusMm": 46.28181211370999,
+      "totalSectors": 1148944,
+      "channelBitLengthNm": 146.6,
+      "pitchLinear": -1.677407663979666e-09,
+      "pitchQuadratic": -1.73989339948962e-10,
+      "pitchCubic": 2.2706221962112883e-09,
+      "layerBreak": 1148944,
+      "layer1Source": "research/experiments/dvd/dl-corrected-prototype/test-dl.iso",
+      "status": "CMC MAG D03 at 4×. The picture fits in the inner part of layer 0. A fresh download adds filler for layer 1.",
+      "media": {
+        "label": "Verbatim DVD+R DL (CMC MAG D03)",
+        "mediaTypePattern": "DVD+R/DL",
+        "manufacturerContains": "CMC MAG",
+        "burnSpeed": 4,
+        "minutes": 20,
+        "mediaCodeContains": "D03"
+      }
+    },
+    {
+      "id": "verbatim-azo-43438",
+      "label": "80-minute CD-R trial (Verbatim AZO reference)",
+      "kind": "cd",
+      "innerRadiusMm": 24.837775,
+      "outerRadiusMm": 58.020875,
+      "sectors": 359848,
+      "usableSectors": 359000,
+      "velocityMmPerSecond": 1200,
+      "pitchLinear": 0,
+      "pitchQuadratic": 0,
+      "pitchCubic": 0,
+      "calibrated": false,
+      "status": "Uses the upstream Verbatim AZO 43438 geometry. Try it on a blank 80-minute CD-R. Use the measured preset instead if your media matches Moser Baer.",
+      "media": {
+        "label": "CD-R",
+        "mediaTypePattern": "CD-R",
+        "manufacturerContains": "",
+        "burnSpeed": 10,
+        "minutes": 10
+      }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "fit": {
+    "u": 90267.36759891598,
+    "v": 5.389598628034119,
+    "coarse_u": 90267.36759891598,
+    "coarse_v": 5.389598628034119,
+    "r0_mm_at_bit": 25.063826848986967,
+    "pitch_um_at_bit": 1.4964872732170724,
+    "bit_nm_assumed": 277.6621,
+    "note": "angles depend only on u and v; any bit length with r0 = u*b and pitch = v*b gives the same image",
+    "dis_equivalent": {
+      "bit_nm": 277.6621,
+      "inner_radius_mm": 25.06382684898697,
+      "outer_radius_mm_for_total_sectors": {
+        "2295104": 111.23065847083468,
+        "2298496": 111.30865317972358
+      },
+      "note": "DiscImageStudio builds its spiral from inner radius, outer radius and track length (total sectors x 38688 x bit); use the outer radius for your disc's sector count"
+    },
+    "angle_span_mm": [
+      24.0,
+      58.0
+    ],
+    "nominal_error_deg": 93502.68176921693,
+    "angle_sigma_deg": 0.15380560843629001,
+    "u_sigma": 0.013820410479649959,
+    "v_sigma": 1.168195584631707e-06,
+    "measured_span_mm": [
+      26.651,
+      54.35
+    ],
+    "angle_sigma_measured_span_deg": 0.1300721368756542,
+    "c_deg": 0.037167904596822066,
+    "chi2_per_dof": 0.28475957184899925,
+    "residual_rms_deg": 0.09918240185176203,
+    "period_ms": 28.70247841410126,
+    "reference_lba": 157959
+  },
+  "cache": {
+    "lba": 179499,
+    "sectors": 1,
+    "plain": {
+      "n": 40,
+      "p50_us": 1423.2,
+      "p95_us": 2444.5,
+      "p99_us": 226337.7,
+      "min_us": 1388.5,
+      "max_us": 226337.7,
+      "failed": 0
+    },
+    "after_flush": {
+      "n": 40,
+      "p50_us": 1954.0,
+      "p95_us": 2786.2,
+      "p99_us": 3824.3,
+      "min_us": 1542.7,
+      "max_us": 3824.3,
+      "failed": 0
+    },
+    "plain_served_from_cache": true,
+    "fua_reads_media": false,
+    "flush_then_read_media": false,
+    "strategy": "evict"
+  },
+  "setup": {
+    "profile": "0x0008",
+    "profile_name": "CD-ROM",
+    "family": "cd",
+    "block_sectors": 1,
+    "last_lba": 358999,
+    "first_track_audio": true,
+    "read_method": "readcd"
+  },
+  "set_cd_speed": {
+    "requested_kBps": 65535,
+    "pure_cav": false,
+    "status": 0,
+    "sense": ""
+  }
+}

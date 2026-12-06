@@ -1,0 +1,21 @@
+{
+  "source": "four alternating black/white quadrants with three complementary reference rings",
+  "sourceTones": [
+    0,
+    255
+  ],
+  "drawingAnnulusMm": [
+    25.5,
+    44.5
+  ],
+  "ringRadiiMm": [
+    28,
+    35,
+    42
+  ],
+  "ringWidthMm": 1.1,
+  "layerBreak": 1148944,
+  "sourceCanvasOuterRadiusMm": 46.28181211370999,
+  "status": "offline prototype; no physical result promised",
+  "layer1": "preserve exact bytes of previous successful DL burn"
+}

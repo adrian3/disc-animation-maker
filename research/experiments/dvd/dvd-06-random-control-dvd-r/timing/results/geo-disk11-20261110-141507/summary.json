@@ -1,0 +1,80 @@
+{
+  "fit": {
+    "u": 179556.26323816285,
+    "v": 5.5521722005241845,
+    "coarse_u": 179556.26323816285,
+    "coarse_v": 5.5521722005241845,
+    "r0_mm_at_bit": 23.93484988964711,
+    "pitch_um_at_bit": 0.7401045543298739,
+    "bit_nm_assumed": 133.3,
+    "note": "angles depend only on u and v; any bit length with r0 = u*b and pitch = v*b gives the same image",
+    "dis_equivalent": {
+      "bit_nm": 133.3,
+      "inner_radius_mm": 23.93484988964711,
+      "outer_radius_mm_for_total_sectors": {
+        "2295104": 57.97635136946981,
+        "2298496": 58.01188106991987
+      },
+      "note": "DiscImageStudio builds its spiral from inner radius, outer radius and track length (total sectors x 38688 x bit); use the outer radius for your disc's sector count"
+    },
+    "angle_span_mm": [
+      24.0,
+      58.0
+    ],
+    "nominal_error_deg": 17826.439560778745,
+    "angle_sigma_deg": 0.15611360146216283,
+    "u_sigma": 0.013537082169271134,
+    "v_sigma": 5.433481766942867e-07,
+    "measured_span_mm": [
+      25.625,
+      54.276
+    ],
+    "angle_sigma_measured_span_deg": 0.13171345303067436,
+    "c_deg": -0.03554874448834392,
+    "chi2_per_dof": 0.7336633214582102,
+    "residual_rms_deg": 0.15920029198525323,
+    "period_ms": 25.47609183833392,
+    "reference_lba": 1011056
+  },
+  "cache": {
+    "lba": 1148928,
+    "sectors": 1,
+    "plain": {
+      "n": 40,
+      "p50_us": 1284.2,
+      "p95_us": 3285.7,
+      "p99_us": 246327.3,
+      "min_us": 1234.8,
+      "max_us": 246327.3,
+      "failed": 0
+    },
+    "fua": {
+      "n": 40,
+      "p50_us": 76318.8,
+      "p95_us": 76626.8,
+      "p99_us": 78774.8,
+      "min_us": 63680.7,
+      "max_us": 78774.8,
+      "failed": 0
+    },
+    "plain_served_from_cache": true,
+    "fua_reads_media": true,
+    "flush_then_read_media": false,
+    "strategy": "fua"
+  },
+  "setup": {
+    "profile": "0x0010",
+    "profile_name": "DVD-ROM",
+    "family": "dvd",
+    "block_sectors": 16,
+    "last_lba": 2297887,
+    "first_track_audio": false,
+    "read_method": "read12"
+  },
+  "set_cd_speed": {
+    "requested_kBps": 5540,
+    "pure_cav": false,
+    "status": 0,
+    "sense": ""
+  }
+}

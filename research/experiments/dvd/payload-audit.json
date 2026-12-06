@@ -1,0 +1,33 @@
+{
+  "file_bytes": 4706074624,
+  "sectors": 2297888,
+  "sector_aligned": true,
+  "ecc_block_aligned": true,
+  "capacity_spare_sectors": 608,
+  "regions": [
+    {
+      "start_lba": 0,
+      "sectors": 8192,
+      "scrambled_byte_counts": {
+        "92": 8478914,
+        "9B": 565298,
+        "A5": 7733004
+      },
+      "unexpected_bytes": 0,
+      "unguarded_white_at_guard_positions": 0,
+      "guard_byte_outside_guard_positions": 0
+    },
+    {
+      "start_lba": 2297376,
+      "sectors": 512,
+      "scrambled_byte_counts": {
+        "92": 506987,
+        "9B": 33790,
+        "A5": 507799
+      },
+      "unexpected_bytes": 0,
+      "unguarded_white_at_guard_positions": 0,
+      "guard_byte_outside_guard_positions": 0
+    }
+  ]
+}

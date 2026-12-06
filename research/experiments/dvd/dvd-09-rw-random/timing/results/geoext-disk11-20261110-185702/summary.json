@@ -1,0 +1,81 @@
+{
+  "fit": {
+    "model": "DiscImageStudio DVD family (ri, ro, cubic relative pitch) fitted directly",
+    "ri_mm": 23.99106463872078,
+    "ro_mm": 57.996998216203544,
+    "c1": -0.0104019996113618,
+    "c2": -0.01045457834642244,
+    "c3": 0.01698342286461352,
+    "sigmas": {
+      "ri_mm": 0.0007260193738210511,
+      "ro_mm": 0.007176203133066654,
+      "c1": 0.003204625414691516,
+      "c2": 0.009253789158452756,
+      "c3": 0.008016324378933886,
+      "c_rad": 0.05854192676864207
+    },
+    "c_deg": 1.827024780679501,
+    "chi2_per_dof": 137.14062865139778,
+    "residual_rms_deg": 7.189677859421408,
+    "measured_span_mm": [
+      25.131472977343304,
+      49.91408351456864
+    ],
+    "angle_sigma_measured_span_deg": 11.22955865595216,
+    "angle_sigma_whole_disc_deg": 229.8128341535673,
+    "period_ms": 25.475754957410757,
+    "reference_lba": 1137440,
+    "total_sectors": 2298496,
+    "bit_nm": 133.3,
+    "dis_preset": {
+      "totalSectors": 2298496,
+      "innerRadiusMm": 23.99106463872078,
+      "outerRadiusMm": 57.996998216203544,
+      "channelBitLengthNm": 133.3,
+      "pitchLinear": -0.0104019996113618,
+      "pitchQuadratic": -0.01045457834642244,
+      "pitchCubic": 0.01698342286461352
+    }
+  },
+  "cache": {
+    "lba": 1148928,
+    "sectors": 1,
+    "plain": {
+      "n": 40,
+      "p50_us": 1359.2,
+      "p95_us": 7014.1,
+      "p99_us": 263187.0,
+      "min_us": 1257.0,
+      "max_us": 263187.0,
+      "failed": 0
+    },
+    "fua": {
+      "n": 40,
+      "p50_us": 76207.7,
+      "p95_us": 127179.5,
+      "p99_us": 178099.5,
+      "min_us": 50689.5,
+      "max_us": 178099.5,
+      "failed": 0
+    },
+    "plain_served_from_cache": true,
+    "fua_reads_media": true,
+    "flush_then_read_media": false,
+    "strategy": "fua"
+  },
+  "setup": {
+    "profile": "0x0014",
+    "profile_name": "DVD-RW Sequential",
+    "family": "dvd",
+    "block_sectors": 16,
+    "last_lba": 2297887,
+    "first_track_audio": false,
+    "read_method": "read12"
+  },
+  "set_cd_speed": {
+    "requested_kBps": 5540,
+    "pure_cav": false,
+    "status": 0,
+    "sense": ""
+  }
+}
